@@ -1,4 +1,4 @@
-## Olá. Me chamo David 👋
+## Olá! Me chamo David 👋
 
 Estudante de Análise e Desenvolvimento de Sistemas na Fatec Carapicuíba, com interesse em desenvolvimento back-end, banco de dados e infraestrutura de servidores.
 Estou no início da minha jornada na tecnologia, construindo uma base sólida em lógica de programação e desenvolvimento. Busco oportunidades de estágio onde possa aplicar o que estou aprendendo e crescer junto com uma equipe técnica.

@@ -39,7 +39,7 @@ Buscando estágio na região de São Paulo.
 </tr>
 <tr>
 <td colspan="2">
-<b><a href="https://github.com/davidfrst/dev-web">Portfólio pessoal</a></b><br>
+<b><a href="https://github.com/davidfrst/Portfolio">Portfólio pessoal</a></b><br>
 <sub>Página responsiva com HTML semântico, Flexbox, Grid, media queries, formulário com validação nativa e tema claro/escuro.</sub><br><br>
 <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
 </td>
